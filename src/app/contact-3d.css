@@ -1,0 +1,210 @@
+.contact-hero {
+  background:
+    radial-gradient(circle at 82% 20%, rgba(104, 220, 247, .25), transparent 26%),
+    linear-gradient(145deg, #f7fbfc, #e6f4f8);
+}
+
+.contact-section {
+  padding: 105px 0 125px;
+  background:
+    radial-gradient(circle at 50% 10%, rgba(255,255,255,.95), transparent 34%),
+    linear-gradient(145deg, #d7f2fb, #9ddcf0);
+}
+
+.contact-section .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 48px;
+  perspective: 1400px;
+}
+
+.contact-3d-card {
+  position: relative;
+  min-width: 0;
+  padding: clamp(34px, 4vw, 55px);
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 29px;
+  color: #082735;
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.98), rgba(224,246,252,.94));
+  box-shadow:
+    0 4px 0 #e4f8fe,
+    0 13px 0 rgba(0, 92, 128, .18),
+    0 34px 60px rgba(0, 61, 88, .23),
+    inset 2px 2px 8px rgba(255,255,255,.98),
+    inset -7px -8px 18px rgba(12,128,173,.1);
+  transform: translateZ(0);
+  transform-style: preserve-3d;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.contact-3d-card:hover {
+  transform: translateY(-10px) rotateX(1.5deg) translateZ(24px);
+  box-shadow:
+    0 5px 0 #e8faff,
+    0 15px 0 rgba(0, 92, 128, .2),
+    0 42px 72px rgba(0, 61, 88, .29),
+    0 0 30px rgba(113, 223, 248, .65);
+}
+
+.contact-card-icon {
+  position: absolute;
+  top: 32px;
+  right: 34px;
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 1px solid #a7dcec;
+  border-radius: 18px;
+  color: #006a90;
+  background: linear-gradient(145deg, #f8fdff, #cceef8);
+  box-shadow: 0 6px 13px rgba(0, 90, 126, .16);
+  transform: translateZ(30px);
+}
+
+.contact-card-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.contact-3d-card .eyebrow {
+  margin: 5px 80px 16px 0;
+  color: #00789f;
+}
+
+.contact-3d-card h2 {
+  max-width: calc(100% - 55px);
+  margin: 0 0 30px;
+  color: #072633;
+  font-size: clamp(39px, 4.2vw, 64px);
+  line-height: .98;
+  letter-spacing: -.045em;
+  transform: translateZ(25px);
+}
+
+.contact-3d-card address {
+  color: #365c6c;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 1.55;
+}
+
+.contact-links {
+  display: grid;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.contact-links a {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid #c2e3ed;
+  border-radius: 14px;
+  color: #005c80;
+  background: rgba(255,255,255,.72);
+  box-shadow: 0 4px 9px rgba(0,79,108,.08);
+  font-weight: 800;
+  transition: transform .25s ease, background .25s ease;
+}
+
+.contact-links a:hover {
+  background: white;
+  transform: translateX(6px);
+}
+
+.contact-links svg {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+}
+
+.contact-links span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.hours-list {
+  display: grid;
+  margin-bottom: 31px;
+  border-top: 1px solid #bbdce6;
+}
+
+.hours-row {
+  display: grid;
+  grid-template-columns: minmax(145px, .8fr) minmax(0, 1.2fr);
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #bbdce6;
+}
+
+.hours-row span {
+  color: #476b79;
+  line-height: 1.4;
+}
+
+.hours-row strong {
+  color: #092532;
+  line-height: 1.4;
+}
+
+.contact-quote-button {
+  color: #042c3b;
+  box-shadow:
+    0 4px 0 #0083a5,
+    0 11px 20px rgba(0, 94, 125, .23);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.contact-quote-button:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 6px 0 #007793,
+    0 16px 28px rgba(0, 94, 125, .3);
+}
+
+@media (max-width: 900px) {
+  .contact-section .contact-grid {
+    grid-template-columns: 1fr;
+    width: min(680px, calc(100% - 40px));
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 72px 0 88px;
+  }
+
+  .contact-section .contact-grid {
+    width: min(100% - 26px, 680px);
+    gap: 35px;
+  }
+
+  .contact-card-icon {
+    top: 24px;
+    right: 24px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .hours-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .contact-quote-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-3d-card,
+  .contact-3d-card:hover {
+    transition: none;
+    transform: none;
+  }
+}

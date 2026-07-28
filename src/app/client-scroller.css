@@ -1,0 +1,85 @@
+.client-scroller {
+  overflow: hidden;
+  padding: 24px 0 28px;
+  border-top: 1px solid rgba(255,255,255,.6);
+  border-bottom: 1px solid #a8dceb;
+  background: #78cbe7;
+}
+
+.client-scroller > p {
+  margin: 0 0 13px;
+  color: #064866;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .17em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.client-scroller-window {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+.client-scroller-track {
+  display: flex;
+  width: max-content;
+  animation: client-logo-scroll 32s linear infinite;
+  will-change: transform;
+}
+
+.client-scroller-window:hover .client-scroller-track {
+  animation-play-state: paused;
+}
+
+.client-logo-set {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  padding-right: 42px;
+}
+
+.client-logo {
+  flex: 0 0 auto;
+  height: 105px;
+  border-radius: 12px;
+  background-color: #78cbe7;
+  background-image: url("/client-logos.png");
+  background-repeat: no-repeat;
+  background-size: 1622px 303px;
+  filter: drop-shadow(0 7px 9px rgba(0,65,95,.14));
+  transition: filter .25s ease, transform .25s ease;
+}
+
+.client-logo:hover {
+  filter: drop-shadow(0 11px 12px rgba(0,65,95,.25));
+  transform: translateY(-4px) scale(1.02);
+}
+
+.logo-tradekings { width: 455px; background-position: -65px -27px; }
+.logo-bimbe { width: 430px; height: 135px; background-position: -560px -14px; }
+.logo-manzivalley { width: 555px; background-position: -990px -32px; }
+.logo-innova { width: 290px; background-position: -174px -181px; }
+.logo-chicco { width: 190px; background-position: -682px -178px; }
+.logo-meru { width: 190px; background-position: -1174px -177px; }
+
+@keyframes client-logo-scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 600px) {
+  .client-scroller {
+    padding: 18px 0 20px;
+  }
+
+  .client-logo-set {
+    gap: 25px;
+    padding-right: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .client-scroller-track {
+    animation-play-state: paused;
+  }
+}

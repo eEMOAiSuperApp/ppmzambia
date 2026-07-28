@@ -1,24 +1,56 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, .72);
+  background: linear-gradient(135deg, rgba(255,255,255,.78), rgba(230,247,253,.66));
+  box-shadow: 0 10px 34px rgba(5, 57, 78, .12);
+  -webkit-backdrop-filter: blur(24px) saturate(165%);
+  backdrop-filter: blur(24px) saturate(165%);
+}
+
+.header .nav {
+  height: 96px;
+}
+
 .header .brand {
-  min-width: 118px;
-  padding: 4px 14px;
-  border-radius: 14px;
-  background: white;
+  min-width: 154px;
+  padding: 5px 16px;
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255,255,255,.76), rgba(220,245,253,.46));
+  box-shadow:
+    0 8px 24px rgba(0, 73, 102, .12),
+    inset 1px 1px 1px rgba(255,255,255,.95),
+    inset -1px -1px 10px rgba(56,172,211,.08);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
 }
 
 .header .brand img {
-  width: 106px;
-  height: 64px;
+  width: 128px;
+  height: 80px;
   object-fit: contain;
-  filter: brightness(1.08) saturate(1.08);
+  filter: brightness(1.1) saturate(1.12) drop-shadow(0 4px 7px rgba(0,100,143,.15));
+}
+
+.header .navlinks a {
+  text-shadow: 0 1px rgba(255,255,255,.75);
 }
 
 @media (max-width: 600px) {
-  .header .brand {
-    min-width: 90px;
-    padding: 3px 8px;
+  .header .nav {
+    height: 82px;
   }
+
+  .header .brand {
+    min-width: 102px;
+    padding: 3px 9px;
+    border-radius: 16px;
+  }
+
   .header .brand img {
-    width: 82px;
-    height: 56px;
+    width: 88px;
+    height: 68px;
   }
 }

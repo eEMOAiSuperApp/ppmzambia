@@ -60,12 +60,12 @@ span {
   }
 
   .nav {
-    height: 72px;
+    height: 86px;
   }
 
   .navlinks {
-    top: 66px;
-    max-height: calc(100vh - 86px);
+    top: 80px;
+    max-height: calc(100vh - 96px);
     overflow-y: auto;
   }
 
@@ -215,13 +215,13 @@ span {
   }
 
   .header .brand {
-    min-width: 74px;
-    padding: 2px 5px;
+    min-width: 94px;
+    padding: 3px 7px;
   }
 
   .header .brand img {
-    width: 70px;
-    height: 52px;
+    width: 82px;
+    height: 62px;
   }
 
   .banner-carousel-stage {

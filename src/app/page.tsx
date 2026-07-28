@@ -3,15 +3,35 @@ import products from "@/data/products.generated.json";
 import categories from "@/data/categories.generated.json";
 import { ProductCard } from "@/components/ProductCard";
 import { HeroBannerCarousel } from "@/components/HeroBannerCarousel";
+import { ClientLogoScroller } from "@/components/ClientLogoScroller";
 
 const featured = (products as any[])
   .filter((product) => ["sport", "punch", "spiral", "milka", "round"].some((name) => product.name.toLowerCase().includes(name)))
   .slice(0, 8);
 
+const testimonials = [
+  {
+    quote: "The packaging you are supplying us is great. We receive it on time. Overall, great service.",
+    name: "Wasim Mindhola",
+    location: "Bimbe",
+  },
+  {
+    quote: "The best place for all plastic products. Been serving me for about 20 years now. Awesome company. No complaints.",
+    name: "Stewart Simpson",
+    location: "Manzivalley",
+  },
+  {
+    quote: "Products available even on short notice. Competitive prices. Your jars look good on all our products. Thank you so much.",
+    name: "Abid Tashkent",
+    location: "Chicco",
+  },
+];
+
 export default function Home() {
   return (
     <>
       <HeroBannerCarousel />
+      <ClientLogoScroller />
       <section className="section shell">
         <div className="section-head">
           <div><p className="eyebrow">Find your format</p><h2>Twelve ways into the range.</h2></div>
@@ -31,6 +51,26 @@ export default function Home() {
         <div className="shell">
           <div className="section-head"><div><p className="eyebrow">Selected range</p><h2>Packaging with presence.</h2></div></div>
           <div className="product-grid">{featured.map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}</div>
+        </div>
+      </section>
+      <section className="testimonials-section" aria-labelledby="testimonials-title">
+        <div className="shell">
+          <div className="testimonials-heading">
+            <p className="eyebrow">Client testimonials</p>
+            <h2 id="testimonials-title">What our customers say about us.</h2>
+          </div>
+          <div className="testimonials-grid">
+            {testimonials.map((testimonial, index) => (
+              <figure className="testimonial-card" key={testimonial.name} style={{"--card-index": index} as React.CSSProperties}>
+                <span className="testimonial-quote-mark" aria-hidden="true">“</span>
+                <blockquote>{testimonial.quote}</blockquote>
+                <figcaption>
+                  <strong>{testimonial.name}</strong>
+                  <span>{testimonial.location}</span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
       <section className="section shell split">

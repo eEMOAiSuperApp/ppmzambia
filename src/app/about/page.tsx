@@ -38,14 +38,20 @@ export default function About() {
         </div>
       </section>
 
-      <section className="about-intro shell">
-        <div className="about-intro-heading">
-          <p className="eyebrow">Since 2000</p>
-          <h2>From preforms to complete packaging ranges.</h2>
-        </div>
-        <div className="about-intro-copy">
-          <p>PPM Zambia began by manufacturing PET preforms and has developed into a broader plastic-packaging manufacturer serving businesses across Zambia. From compact PET bottles and specialist condiment packaging to jars, closures, containers, jerry cans, buckets and large dispenser bottles, the catalogue supports a wide range of products and industries.</p>
-          <p>The range is organised to help customers compare packaging by size, format and intended application. Customers can explore available designs online and then contact PPM Zambia to confirm technical requirements, colours, compatible closures, order quantities and production availability.</p>
+      <section className="about-story">
+        <div className="shell">
+          <p className="eyebrow">About us</p>
+          <div className="about-story-card">
+            <div className="about-story-label"><span>Established</span><strong>Lusaka · 2000</strong></div>
+            <h2>Serving Zambia Since 2000</h2>
+            <p>Established in the year 2000, we are situated in the heart of Lusaka&apos;s heavy industrial area. With state-of-the-art machinery and an uncompromising attitude towards quality, our vision is to supply the ever-growing market with affordable products. Beginning humbly as a company which would only provide preforms—hence our name, PET Preforms Manufacturers—we now have more than 20 years of experience in manufacturing a wide range of PET products.</p>
+            <p>From bottles for water, juice or drinks and jars for peanut butter or sauce, to products for the pharmaceutical, detergent and cosmetic industries, specialised bottles such as honey and tomato-sauce bottles, dispensers and customised bottles, we cater for an extensive PET market. We are also manufacturers of jerry cans (containers), different sizes of household buckets, as well as heavy-duty buckets for oil and paint.</p>
+            <p>We are hopeful that our wide range of products will interest you.</p>
+            <div className="about-story-actions">
+              <Link className="about-story-button primary" href="/products/">Explore our products <span aria-hidden="true">→</span></Link>
+              <Link className="about-story-button secondary" href="/request-quote/">Request a quotation</Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -61,7 +67,6 @@ export default function About() {
       <section className="section shell about-timeline-section">
         <div className="section-head">
           <div><p className="eyebrow">How the range developed</p><h2>A focused manufacturing journey.</h2></div>
-          <p>Verified milestones only—without inventing expansion dates.</p>
         </div>
         <div className="about-timeline">
           {milestones.map((item, index) => (

@@ -94,15 +94,17 @@
   content: "";
 }
 
-.applications-page .category-grid > a:hover {
+.applications-page .category-grid > a:hover,
+.applications-page .category-grid > a:focus-visible {
   border-color: #65bdd0;
-  color: var(--ink);
+  color: white;
   background:
-    linear-gradient(145deg, #ffffff 0%, #eaf7f9 60%, #d2e9ef 100%);
+    linear-gradient(145deg, #087fa9 0%, #006784 60%, #004f6c 100%);
   box-shadow:
-    0 15px 0 #b8d4dc,
-    0 27px 40px rgba(5, 57, 76, 0.2),
-    inset 0 2px 0 white;
+    0 15px 0 #00475f,
+    0 27px 40px rgba(5, 57, 76, 0.28),
+    0 0 25px rgba(89, 218, 245, .5),
+    inset 0 2px 0 rgba(255,255,255,.3);
   transform: translateY(-8px) rotateX(2deg);
 }
 
@@ -136,12 +138,34 @@
   font-weight: 900;
 }
 
-.applications-page .category-grid > a:hover p {
-  color: #1d414f;
+.applications-page .category-grid > a:hover h3,
+.applications-page .category-grid > a:focus-visible h3 {
+  color: #ffffff;
 }
 
-.applications-page .category-grid > a:hover strong {
-  color: #005777;
+.applications-page .category-grid > a:hover p,
+.applications-page .category-grid > a:focus-visible p {
+  color: #e9faff;
+}
+
+.applications-page .category-grid > a:hover strong,
+.applications-page .category-grid > a:focus-visible strong {
+  color: #a9efff;
+}
+
+.applications-page .category-grid > a:hover span,
+.applications-page .category-grid > a:focus-visible span {
+  color: #003e55;
+  background: #91eaff;
+}
+
+.applications-page .category-grid > a:hover h3,
+.applications-page .category-grid > a:hover p,
+.applications-page .category-grid > a:hover strong,
+.applications-page .category-grid > a:focus-visible h3,
+.applications-page .category-grid > a:focus-visible p,
+.applications-page .category-grid > a:focus-visible strong {
+  text-shadow: 0 1px 2px rgba(0, 33, 47, .3);
 }
 
 @media (max-width: 900px) {
