@@ -1,0 +1,86 @@
+[
+  {
+    "id": "pet-bottles-100-750",
+    "name": "100 ml–750 ml PET Bottles",
+    "expectedCount": 85,
+    "sourceCount": 85,
+    "productCount": 37
+  },
+  {
+    "id": "pet-bottles-1-10l",
+    "name": "1 L–10 L PET Bottles",
+    "expectedCount": 36,
+    "sourceCount": 36,
+    "productCount": 11
+  },
+  {
+    "id": "beverage-bottles",
+    "name": "Beverage Bottles",
+    "expectedCount": 3,
+    "sourceCount": 3,
+    "productCount": 3
+  },
+  {
+    "id": "dispenser-bottles",
+    "name": "Dispenser Bottles",
+    "expectedCount": 7,
+    "sourceCount": 7,
+    "productCount": 3
+  },
+  {
+    "id": "plastic-jars",
+    "name": "Plastic Jars",
+    "expectedCount": 15,
+    "sourceCount": 15,
+    "productCount": 2
+  },
+  {
+    "id": "condiments",
+    "name": "Condiments Packaging",
+    "expectedCount": 30,
+    "sourceCount": 30,
+    "productCount": 14
+  },
+  {
+    "id": "home-care",
+    "name": "Home Care, Cosmetic, Pharmaceutical & Chemical Packaging",
+    "expectedCount": 63,
+    "sourceCount": 63,
+    "productCount": 20
+  },
+  {
+    "id": "dairy",
+    "name": "Dairy Packaging",
+    "expectedCount": 2,
+    "sourceCount": 2,
+    "productCount": 1
+  },
+  {
+    "id": "hdpe-containers",
+    "name": "HDPE Containers & Jerry Cans",
+    "expectedCount": 6,
+    "sourceCount": 6,
+    "productCount": 4
+  },
+  {
+    "id": "buckets",
+    "name": "Buckets",
+    "expectedCount": 7,
+    "sourceCount": 7,
+    "productCount": 2
+  },
+  {
+    "id": "caps-closures",
+    "name": "Caps & Closures",
+    "expectedCount": 9,
+    "sourceCount": 9,
+    "productCount": 9
+  },
+  {
+    "id": "pet-preforms",
+    "name": "PET Preform Range",
+    "expectedCount": 1,
+    "sourceCount": 1,
+    "productCount": 1
+  }
+]

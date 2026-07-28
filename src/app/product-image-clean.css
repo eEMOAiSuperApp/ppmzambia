@@ -1,0 +1,47 @@
+/*
+ * The approved artwork contains a legacy contact strip at the bottom.
+ * Product presentation frames enlarge from the top edge so that strip stays
+ * outside the visible crop while the original source files remain untouched.
+ */
+.product-card .product-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card .product-image img {
+  width: 100%;
+  height: 108%;
+  max-width: none;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.product-gallery .detail-main {
+  overflow: hidden;
+}
+
+.product-gallery .gallery-image {
+  width: 100%;
+  height: 108%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.product-gallery .gallery button {
+  overflow: hidden;
+}
+
+.product-gallery .gallery button img {
+  width: 100%;
+  height: 108%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+@media (max-width: 600px) {
+  .product-card .product-image img,
+  .product-gallery .gallery-image,
+  .product-gallery .gallery button img {
+    height: 109%;
+  }
+}

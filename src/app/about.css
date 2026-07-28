@@ -1,0 +1,166 @@
+.about-hero {
+  overflow: hidden;
+  padding: 90px 0;
+  color: white;
+  background:
+    radial-gradient(circle at 82% 20%, rgba(0, 186, 218, 0.75), transparent 30%),
+    linear-gradient(135deg, #06384e, #00698f 62%, #008dab);
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.about-hero h1 {
+  max-width: 720px;
+  margin: 18px 0 28px;
+  font-size: clamp(52px, 6vw, 92px);
+  line-height: 0.92;
+  letter-spacing: -0.06em;
+}
+
+.about-hero-grid > div:first-child > p:not(.eyebrow) {
+  max-width: 630px;
+  color: #d2eef4;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.about-visuals {
+  position: relative;
+  min-height: 570px;
+  perspective: 1200px;
+}
+
+.about-visuals img {
+  position: absolute;
+  width: 55%;
+  border-radius: 25px;
+  box-shadow: 0 32px 80px rgba(0, 28, 40, 0.38);
+}
+
+.about-visual-one { top: 0; right: 2%; z-index: 2; transform: rotate(5deg); }
+.about-visual-two { bottom: 0; left: 0; z-index: 3; transform: rotate(-5deg); }
+.about-visual-three { right: 1%; bottom: -3%; z-index: 4; width: 40% !important; transform: rotate(3deg); }
+
+.about-intro {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+  padding-top: 110px;
+  padding-bottom: 110px;
+}
+
+.about-intro h2,
+.about-timeline-section h2,
+.about-cta h2 {
+  margin: 12px 0;
+  font-size: clamp(42px, 5vw, 70px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.about-intro-copy {
+  padding-top: 23px;
+  border-top: 1px solid #bcd0d6;
+}
+
+.about-intro-copy p {
+  margin: 0 0 25px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.about-numbers {
+  color: white;
+  background: var(--ink);
+}
+
+.about-number-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.about-number-grid > div {
+  min-height: 190px;
+  padding: 38px 28px;
+  border-right: 1px solid #35505b;
+}
+
+.about-number-grid > div:first-child { border-left: 1px solid #35505b; }
+.about-number-grid strong { display: block; color: #78e4f4; font-size: clamp(42px, 5vw, 68px); letter-spacing: -0.05em; }
+.about-number-grid span { display: block; margin-top: 11px; color: #c4d9df; font-size: 13px; }
+
+.about-timeline-section .section-head > p {
+  max-width: 300px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.about-timeline {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid #c7d8dc;
+  border-left: 1px solid #c7d8dc;
+}
+
+.about-timeline article {
+  position: relative;
+  min-height: 320px;
+  padding: 28px 24px;
+  border-right: 1px solid #c7d8dc;
+  border-bottom: 1px solid #c7d8dc;
+  transition: 0.25s;
+}
+
+.about-timeline article:hover {
+  color: white;
+  background: var(--blue);
+  transform: translateY(-7px);
+  box-shadow: var(--shadow);
+}
+
+.about-timeline article:hover p { color: #d4edf3; }
+.about-timeline-index { margin-bottom: 75px; color: var(--cyan); font-size: 12px; font-weight: 900; }
+.about-timeline h3 { margin: 11px 0 15px; font-size: 22px; line-height: 1.15; }
+.about-timeline article > p:last-child { color: var(--muted); font-size: 14px; line-height: 1.65; }
+
+.about-cta {
+  padding: 80px 0;
+  color: white;
+  background: var(--blue);
+}
+
+.about-cta .shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.about-cta h2 { max-width: 760px; }
+
+@media (max-width: 950px) {
+  .about-hero-grid,
+  .about-intro { grid-template-columns: 1fr; gap: 45px; }
+  .about-visuals { min-height: 530px; }
+  .about-number-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-timeline { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .about-hero { padding: 65px 0 35px; }
+  .about-hero h1 { font-size: 52px; }
+  .about-visuals { min-height: 390px; }
+  .about-intro { padding-top: 70px; padding-bottom: 70px; }
+  .about-number-grid,
+  .about-timeline { grid-template-columns: 1fr; }
+  .about-number-grid > div { min-height: 140px; border-left: 1px solid #35505b; border-bottom: 1px solid #35505b; }
+  .about-timeline article { min-height: 260px; }
+  .about-timeline-index { margin-bottom: 45px; }
+  .about-cta .shell { align-items: flex-start; flex-direction: column; }
+}

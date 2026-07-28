@@ -1,0 +1,149 @@
+.banner-carousel {
+  padding: 0;
+  overflow: hidden;
+  background: #eaf3fa;
+}
+
+.banner-carousel-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1700 / 900;
+  max-height: calc(100vh - 78px);
+  min-height: 420px;
+  overflow: hidden;
+  perspective: 1600px;
+  background: #dceaf7;
+}
+
+.banner-carousel-slide {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform-origin: 70% 58%;
+  will-change: transform, opacity;
+}
+
+.banner-carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-carousel-active.banner-direction-forward {
+  animation: banner-enter-right 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.banner-carousel-active.banner-direction-back {
+  animation: banner-enter-left 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.banner-carousel-exit.banner-direction-forward {
+  z-index: 2;
+  animation: banner-exit-left 0.9s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+.banner-carousel-exit.banner-direction-back {
+  z-index: 2;
+  animation: banner-exit-right 0.9s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+.banner-carousel-controls {
+  position: absolute;
+  right: 3%;
+  bottom: 4%;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  background: rgba(4, 41, 64, 0.7);
+  backdrop-filter: blur(9px);
+}
+
+.banner-carousel-controls > button {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: white;
+  background: rgba(255, 255, 255, 0.13);
+  cursor: pointer;
+}
+
+.banner-carousel-controls > button:hover {
+  color: #006fa8;
+  background: white;
+}
+
+.banner-carousel-dots {
+  display: flex;
+  gap: 7px;
+}
+
+.banner-carousel-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.banner-carousel-dots button.active {
+  width: 31px;
+  border-radius: 999px;
+  background: #22b7ef;
+}
+
+@keyframes banner-enter-right {
+  from { opacity: 0; transform: translateX(100%) scale(0.92) rotateY(-8deg); }
+  to { opacity: 1; transform: translateX(0) scale(1) rotateY(0); }
+}
+
+@keyframes banner-enter-left {
+  from { opacity: 0; transform: translateX(-100%) scale(0.92) rotateY(8deg); }
+  to { opacity: 1; transform: translateX(0) scale(1) rotateY(0); }
+}
+
+@keyframes banner-exit-left {
+  from { opacity: 1; transform: translateX(0) scale(1.035); }
+  to { opacity: 0; transform: translateX(-100%) scale(0.9) rotateY(8deg); }
+}
+
+@keyframes banner-exit-right {
+  from { opacity: 1; transform: translateX(0) scale(1.035); }
+  to { opacity: 0; transform: translateX(100%) scale(0.9) rotateY(-8deg); }
+}
+
+@media (max-width: 760px) {
+  .banner-carousel-stage {
+    min-height: 470px;
+    aspect-ratio: 4 / 3;
+  }
+  .banner-carousel-slide img {
+    object-position: 62% center;
+  }
+  .banner-carousel-controls {
+    right: 50%;
+    bottom: 14px;
+    transform: translateX(50%);
+  }
+  .banner-carousel-controls > button {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-carousel-active,
+  .banner-carousel-exit {
+    animation-duration: 0.01ms !important;
+  }
+}

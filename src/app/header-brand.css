@@ -1,0 +1,24 @@
+.header .brand {
+  min-width: 118px;
+  padding: 4px 14px;
+  border-radius: 14px;
+  background: white;
+}
+
+.header .brand img {
+  width: 106px;
+  height: 64px;
+  object-fit: contain;
+  filter: brightness(1.08) saturate(1.08);
+}
+
+@media (max-width: 600px) {
+  .header .brand {
+    min-width: 90px;
+    padding: 3px 8px;
+  }
+  .header .brand img {
+    width: 82px;
+    height: 56px;
+  }
+}
