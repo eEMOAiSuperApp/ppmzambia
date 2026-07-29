@@ -1,5 +1,6 @@
 import Link from "next/link";
 import products from "@/data/products.generated.json";
+import cmsContent from "@/data/cms-content.json";
 
 export const metadata = { title: "About" };
 
@@ -42,11 +43,9 @@ export default function About() {
         <div className="shell">
           <p className="eyebrow">About us</p>
           <div className="about-story-card">
-            <div className="about-story-label"><span>Established</span><strong>Lusaka · 2000</strong></div>
-            <h2>Serving Zambia Since 2000</h2>
-            <p>Established in the year 2000, we are situated in the heart of Lusaka&apos;s heavy industrial area. With state-of-the-art machinery and an uncompromising attitude towards quality, our vision is to supply the ever-growing market with affordable products. Beginning humbly as a company which would only provide preforms—hence our name, PET Preforms Manufacturers—we now have more than 20 years of experience in manufacturing a wide range of PET products.</p>
-            <p>From bottles for water, juice or drinks and jars for peanut butter or sauce, to products for the pharmaceutical, detergent and cosmetic industries, specialised bottles such as honey and tomato-sauce bottles, dispensers and customised bottles, we cater for an extensive PET market. We are also manufacturers of jerry cans (containers), different sizes of household buckets, as well as heavy-duty buckets for oil and paint.</p>
-            <p>We are hopeful that our wide range of products will interest you.</p>
+            <div className="about-story-label"><span>Established</span><strong>{cmsContent.about.storyLabel}</strong></div>
+            <h2>{cmsContent.about.storyTitle}</h2>
+            {cmsContent.about.storyParagraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             <div className="about-story-actions">
               <Link className="about-story-button primary" href="/products/">Explore our products <span aria-hidden="true">→</span></Link>
               <Link className="about-story-button secondary" href="/request-quote/">Request a quotation</Link>

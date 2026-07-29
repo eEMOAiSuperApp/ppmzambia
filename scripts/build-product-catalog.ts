@@ -66,7 +66,10 @@ async function main(){
   for(const [index,file] of files.entries()){
     try{
       const rel=path.relative(sourceRoot,file).replace(/\\/g,"/");
-      const folder=rel.split("/")[0]; const categoryNumber=Number(folder.match(/Group\s+(\d+)/i)?.[1]);
+      const folder=rel.split("/")[0]; let categoryNumber=Number(folder.match(/Group\s+(\d+)/i)?.[1]);
+      // Catalogue correction: this is a juice bottle and belongs with the
+      // beverage products, even though one source image was filed in Group 7.
+      if(categoryNumber===7 && /dress pet juice/i.test(path.basename(file))) categoryNumber=1;
       const [categoryId,categoryName]=expected[categoryNumber];
       const buf=await fs.readFile(file); const hash=createHash("sha256").update(buf).digest("hex"); (hashes[hash]??=[]).push(rel);
       const meta=await sharp(buf).metadata(); const stem=`${String(index+1).padStart(3,"0")}-${slugify(path.parse(file).name)}`;
@@ -81,9 +84,14 @@ async function main(){
   }
   const groups=new Map<string,any>();
   for(const r of records){
-    const base=stripSequence(path.parse(r.sourceFile).name); const familyKey=`${r.categoryId}:${slugify(base.replace(/\b\d+(?:\.\d+)?\s*(?:mls?|l)\b\s*,?\s*/gi,""))}`;
+    const base=stripSequence(path.parse(r.sourceFile).name);
+    // The 1 L and 5 L PPM bottles are different products, not alternate
+    // photographs of one product. Preserve their capacity in the family key.
+    const isCapacitySpecificPpm=/^\d+(?:\.\d+)?\s*l\s+ppm$/i.test(base);
+    const familyBase=isCapacitySpecificPpm?base:base.replace(/\b\d+(?:\.\d+)?\s*(?:mls?|l)\b\s*,?\s*/gi,"");
+    const familyKey=`${r.categoryId}:${slugify(familyBase)}`;
     if(!groups.has(familyKey)){
-      const name=cleanName(r.sourceFile); groups.set(familyKey,{id:slugify(familyKey),slug:slugify(`${name}-${r.categoryId}`),name,shortName:name.replace(/ Bottle$/,""),categoryId:r.categoryId,categoryName:r.categoryName,sourceFolder:r.sourceFolder,sourceFiles:[],capacities:[],applications:apps(r.categoryNumber,name),material:r.categoryNumber===9?"HDPE":r.categoryNumber===10||r.categoryNumber===11?"Plastic":r.categoryNumber===12?"PET":"PET",images:[],description:"",searchableText:"",isCollection:/collection|all sizes|general/i.test(base),isFeatured:false,sortOrder:groups.size});
+      const name=isCapacitySpecificPpm?`${capacities(base)[0]} PPM Bottle`:cleanName(r.sourceFile); groups.set(familyKey,{id:slugify(familyKey),slug:slugify(`${name}-${r.categoryId}`),name,shortName:name.replace(/ Bottle$/,""),categoryId:r.categoryId,categoryName:r.categoryName,sourceFolder:r.sourceFolder,sourceFiles:[],capacities:[],applications:apps(r.categoryNumber,name),material:r.categoryNumber===9?"HDPE":r.categoryNumber===10||r.categoryNumber===11?"Plastic":r.categoryNumber===12?"PET":"PET",images:[],description:"",searchableText:"",isCollection:/collection|all sizes|general/i.test(base),isFeatured:false,sortOrder:groups.size});
     }
     const g=groups.get(familyKey); g.sourceFiles.push(r.sourceFile); g.capacities=[...new Set([...g.capacities,...capacities(base)])];
     g.images.push({sourceFile:r.sourceFile,webp480:r.paths[0],webp800:r.paths[1],webpOriginal:r.paths[2],alt:`${g.name}${g.capacities.length?` in ${g.capacities.join(", ")}`:""} — ${g.categoryName}`,width:r.width,height:r.height,blurDataURL:r.blurDataURL,dominantColour:"#e8f5f8"});

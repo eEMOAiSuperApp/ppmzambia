@@ -3,7 +3,7 @@
     "id": "pet-bottles-100-750",
     "name": "100 ml–750 ml PET Bottles",
     "expectedCount": 85,
-    "sourceCount": 85,
+    "sourceCount": 86,
     "productCount": 37
   },
   {
@@ -11,7 +11,7 @@
     "name": "1 L–10 L PET Bottles",
     "expectedCount": 36,
     "sourceCount": 36,
-    "productCount": 11
+    "productCount": 12
   },
   {
     "id": "beverage-bottles",
@@ -45,8 +45,8 @@
     "id": "home-care",
     "name": "Home Care, Cosmetic, Pharmaceutical & Chemical Packaging",
     "expectedCount": 63,
-    "sourceCount": 63,
-    "productCount": 20
+    "sourceCount": 62,
+    "productCount": 19
   },
   {
     "id": "dairy",

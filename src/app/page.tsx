@@ -1,6 +1,7 @@
 import Link from "next/link";
 import products from "@/data/products.generated.json";
 import categories from "@/data/categories.generated.json";
+import cmsContent from "@/data/cms-content.json";
 import { ProductCard } from "@/components/ProductCard";
 import { HeroBannerCarousel } from "@/components/HeroBannerCarousel";
 import { ClientLogoScroller } from "@/components/ClientLogoScroller";
@@ -9,23 +10,7 @@ const featured = (products as any[])
   .filter((product) => ["sport", "punch", "spiral", "milka", "round"].some((name) => product.name.toLowerCase().includes(name)))
   .slice(0, 8);
 
-const testimonials = [
-  {
-    quote: "The packaging you are supplying us is great. We receive it on time. Overall, great service.",
-    name: "Wasim Mindhola",
-    location: "Bimbe",
-  },
-  {
-    quote: "The best place for all plastic products. Been serving me for about 20 years now. Awesome company. No complaints.",
-    name: "Stewart Simpson",
-    location: "Manzivalley",
-  },
-  {
-    quote: "Products available even on short notice. Competitive prices. Your jars look good on all our products. Thank you so much.",
-    name: "Abid Tashkent",
-    location: "Chicco",
-  },
-];
+const testimonials = cmsContent.testimonials;
 
 export default function Home() {
   return (
@@ -34,7 +19,7 @@ export default function Home() {
       <ClientLogoScroller />
       <section className="section shell">
         <div className="section-head">
-          <div><p className="eyebrow">Find your format</p><h2>Twelve ways into the range.</h2></div>
+          <div><p className="eyebrow">{cmsContent.home.categoriesEyebrow}</p><h2>{cmsContent.home.categoriesTitle}</h2></div>
           <Link href="/products/">View complete catalogue →</Link>
         </div>
         <div className="category-grid">
@@ -49,7 +34,7 @@ export default function Home() {
       </section>
       <section className="section soft">
         <div className="shell">
-          <div className="section-head"><div><p className="eyebrow">Selected range</p><h2>Packaging with presence.</h2></div></div>
+          <div className="section-head"><div><p className="eyebrow">{cmsContent.home.featuredEyebrow}</p><h2>{cmsContent.home.featuredTitle}</h2></div></div>
           <div className="product-grid">{featured.map((product, index) => <ProductCard key={product.id} product={product} index={index} />)}</div>
         </div>
       </section>
@@ -74,7 +59,7 @@ export default function Home() {
         </div>
       </section>
       <section className="section shell split">
-        <div><p className="eyebrow">A practical process</p><h2>From product discovery to production discussion.</h2></div>
+        <div><p className="eyebrow">{cmsContent.home.processEyebrow}</p><h2>{cmsContent.home.processTitle}</h2></div>
         <ol className="steps">
           <li><b>01</b><span><strong>Explore</strong>Search by packaging type, capacity or application.</span></li>
           <li><b>02</b><span><strong>Shortlist</strong>Compare product families and available artwork.</span></li>
@@ -83,7 +68,7 @@ export default function Home() {
         </ol>
       </section>
       <section className="cta">
-        <div className="shell"><p className="eyebrow light">Let’s package your next product</p><h2>Tell us what you need to hold.</h2><p>Share the product, preferred capacity and estimated quantity. Our team will help you identify a suitable packaging direction.</p><Link className="button white" href="/request-quote/">Start an enquiry</Link></div>
+        <div className="shell"><p className="eyebrow light">{cmsContent.home.ctaEyebrow}</p><h2>{cmsContent.home.ctaTitle}</h2><p>{cmsContent.home.ctaText}</p><Link className="button white" href="/request-quote/">Start an enquiry</Link></div>
       </section>
     </>
   );

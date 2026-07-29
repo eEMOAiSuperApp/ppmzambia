@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { contact } from "@/lib/site";
+import cmsContent from "@/data/cms-content.json";
 
 export const metadata = { title: "Contact" };
 
 const hours = [
   { days: "Monday–Thursday", time: "08:00–12:30 · 14:00–16:30" },
   { days: "Friday", time: "08:00–11:30 · 14:00–16:30" },
-  { days: "Saturday", time: "08:00–11:30" },
+  { days: "Saturday", time: "08:00–12:30" },
   { days: "Sunday and public holidays", time: "Closed unless otherwise advised" },
 ];
 
@@ -16,9 +17,9 @@ export default function Contact() {
     <>
       <section className="page-hero contact-hero">
         <div className="shell">
-          <p className="eyebrow">Contact PPM Zambia</p>
-          <h1>Talk directly to our team.</h1>
-          <p>For specifications, colours, compatible closures, quantities and current production availability, send an enquiry or contact us directly.</p>
+          <p className="eyebrow">{cmsContent.contact.eyebrow}</p>
+          <h1>{cmsContent.contact.title}</h1>
+          <p>{cmsContent.contact.intro}</p>
         </div>
       </section>
 
@@ -29,7 +30,7 @@ export default function Contact() {
             <p className="eyebrow">Visit us</p>
             <h2>Factory &amp; office</h2>
             <address>
-              Plot 3268A<br />
+              Plot 5268<br />
               P.O. Box 30508<br />
               Buyantanshi Road<br />
               Heavy Industrial Area<br />

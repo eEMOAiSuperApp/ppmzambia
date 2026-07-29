@@ -1287,7 +1287,8 @@
     "sourceFolder": "Group 1 = 100mls - 750mls PET Bottles",
     "sourceFiles": [
       "500mls Dress PET Juice (1).jpg",
-      "500mls Dress PET Juice (2).jpg"
+      "500mls Dress PET Juice (2).jpg",
+      "500mls Dress PET Juice.jpg"
     ],
     "capacities": [
       "500 ml"
@@ -1319,10 +1320,21 @@
         "height": 1080,
         "blurDataURL": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAAAwBQCdASoUABQAPu1sqlEppaOiqAqpMB2JbAClrYzGVXiS0ITi9XTRfIxY76viVsboAAD+se2TFO4feggCWXciOI+9A6D3+oJ+M5rZPWHLtwUclzimByNbVt8sy/rAe/4cITcqVRGKjLntfFFG3P25ENEuitJE4/WUXis2llfKps+Yf5QHiUQUQrJtri3TTOW/S0iuWUsxJQpAgIsV8toDK/DUutB9k+m0cpnFElJ/4JlgFPDSaa7f2gWWd27E4AA=",
         "dominantColour": "#e8f5f8"
+      },
+      {
+        "sourceFile": "500mls Dress PET Juice.jpg",
+        "webp480": "/products/pet-bottles-100-750/232-500mls-dress-pet-juice-480.webp",
+        "webp800": "/products/pet-bottles-100-750/232-500mls-dress-pet-juice-800.webp",
+        "webpOriginal": "/products/pet-bottles-100-750/232-500mls-dress-pet-juice-1080.webp",
+        "alt": "Dress PET Juice Bottle in 500 ml — 100 ml–750 ml PET Bottles",
+        "width": 1080,
+        "height": 1080,
+        "blurDataURL": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBQCdASoUABQAPu1urlIppiQiqAgBMB2JbACdMxgBs4f6BV822gZoeOp9c9MdGfAAAP6wEF7+69bXK8jCO2ACyrgGZiE/67LmiHatqPQgJhIv/hQmYR32DsIRmhvZ3pTY56wim8MNbsidSj3vAI9h26OLeqGgioCs4vNS1D8MTgjJwhLyUu4a5jmVauXO3gDZcOraizu7KNOKzo+O93kojgYD4k+KyCpFpI2YwLeNgxjL2Abaa3eAAAA=",
+        "dominantColour": "#e8f5f8"
       }
     ],
     "description": "The Dress PET Juice Bottle is part of PPM Zambia’s 100 ml–750 ml PET Bottles range and is presented in 500 ml. Contact PPM Zambia to confirm specifications, colours, closure compatibility and current production availability.",
-    "searchableText": "dress pet juice bottle 100 ml–750 ml pet bottles 500 ml 500mls dress pet juice (1).jpg 500mls dress pet juice (2).jpg beverages general packaging",
+    "searchableText": "dress pet juice bottle 100 ml–750 ml pet bottles 500 ml 500mls dress pet juice (1).jpg 500mls dress pet juice (2).jpg 500mls dress pet juice.jpg beverages general packaging",
     "isCollection": false,
     "isFeatured": false,
     "sortOrder": 26
@@ -2596,20 +2608,18 @@
     "sortOrder": 50
   },
   {
-    "id": "pet-bottles-1-10l-ppm",
-    "slug": "ppm-bottle-pet-bottles-1-10l",
-    "name": "PPM Bottle",
-    "shortName": "PPM",
+    "id": "pet-bottles-1-10l-1l-ppm",
+    "slug": "1-l-ppm-bottle-pet-bottles-1-10l",
+    "name": "1 L PPM Bottle",
+    "shortName": "1 L PPM",
     "categoryId": "pet-bottles-1-10l",
     "categoryName": "1 L–10 L PET Bottles",
     "sourceFolder": "Group 2 = 1l - 10l PET Bottles",
     "sourceFiles": [
-      "1l PPM.jpg",
-      "5l PPM.jpg"
+      "1l PPM.jpg"
     ],
     "capacities": [
-      "1 L",
-      "5 L"
+      "1 L"
     ],
     "applications": [
       "Beverages",
@@ -2622,26 +2632,15 @@
         "webp480": "/products/pet-bottles-1-10l/108-1l-ppm-480.webp",
         "webp800": "/products/pet-bottles-1-10l/108-1l-ppm-800.webp",
         "webpOriginal": "/products/pet-bottles-1-10l/108-1l-ppm-1080.webp",
-        "alt": "PPM Bottle in 1 L — 1 L–10 L PET Bottles",
+        "alt": "1 L PPM Bottle in 1 L — 1 L–10 L PET Bottles",
         "width": 1080,
         "height": 1080,
         "blurDataURL": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACwBACdASoUABQAPu1usFIppiSiqAgBMB2JZwDDrAxvIMg9qUd4bZvkDQXJT1eIAMpBt3gxV5dG9XM3U+9JlCkuieANycvSRRVqXWpyVMvawxtpRl9pzaiyWPCq1pKE20ivvm8IoH7gW0gv5e1lC+WLV4rbtjtozDmtwtWupfW9Og+pKsW33Uza2lSCwtzmE2kKmiAAAAA=",
         "dominantColour": "#e8f5f8"
-      },
-      {
-        "sourceFile": "5l PPM.jpg",
-        "webp480": "/products/pet-bottles-1-10l/131-5l-ppm-480.webp",
-        "webp800": "/products/pet-bottles-1-10l/131-5l-ppm-800.webp",
-        "webpOriginal": "/products/pet-bottles-1-10l/131-5l-ppm-1080.webp",
-        "alt": "PPM Bottle in 1 L, 5 L — 1 L–10 L PET Bottles",
-        "width": 1080,
-        "height": 1080,
-        "blurDataURL": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAABwBQCdASoUABQAPu1urlKppiQiqAgBMB2JbACw7dwAel81wVVsA+r8m2NM743uoJVGcucAAPy0q6bK6V7R4KiVZ7MuKY7EdYAQUVV7yDsAu5lcktD87CymIjjVuTaZgWZt8GF1y+Yjr6WL1N8gDwqyp5B6l6f5dngy7S/z2mlFLB44NFsnlMw/cZKYzr9RlAo9RN1wkgYvcFrLyNHDtROlc59ZnkLMTbxg4MOQ/bszpCiWlDSIlweElqv+HUa9xX8Ic7QAAAA=",
-        "dominantColour": "#e8f5f8"
       }
     ],
-    "description": "The PPM Bottle is part of PPM Zambia’s 1 L–10 L PET Bottles range and is presented in 1 L, 5 L. Contact PPM Zambia to confirm specifications, colours, closure compatibility and current production availability.",
-    "searchableText": "ppm bottle 1 l–10 l pet bottles 1 l 5 l 1l ppm.jpg 5l ppm.jpg beverages general packaging",
+    "description": "The 1 L PPM Bottle is part of PPM Zambia’s 1 L–10 L PET Bottles range and is presented in 1 L. Contact PPM Zambia to confirm specifications, colours, closure compatibility and current production availability.",
+    "searchableText": "1 l ppm bottle 1 l–10 l pet bottles 1 l 1l ppm.jpg beverages general packaging",
     "isCollection": false,
     "isFeatured": false,
     "sortOrder": 51
@@ -3068,6 +3067,44 @@
     "sortOrder": 57
   },
   {
+    "id": "pet-bottles-1-10l-5l-ppm",
+    "slug": "5-l-ppm-bottle-pet-bottles-1-10l",
+    "name": "5 L PPM Bottle",
+    "shortName": "5 L PPM",
+    "categoryId": "pet-bottles-1-10l",
+    "categoryName": "1 L–10 L PET Bottles",
+    "sourceFolder": "Group 2 = 1l - 10l PET Bottles",
+    "sourceFiles": [
+      "5l PPM.jpg"
+    ],
+    "capacities": [
+      "5 L"
+    ],
+    "applications": [
+      "Beverages",
+      "General Packaging"
+    ],
+    "material": "PET",
+    "images": [
+      {
+        "sourceFile": "5l PPM.jpg",
+        "webp480": "/products/pet-bottles-1-10l/131-5l-ppm-480.webp",
+        "webp800": "/products/pet-bottles-1-10l/131-5l-ppm-800.webp",
+        "webpOriginal": "/products/pet-bottles-1-10l/131-5l-ppm-1080.webp",
+        "alt": "5 L PPM Bottle in 5 L — 1 L–10 L PET Bottles",
+        "width": 1080,
+        "height": 1080,
+        "blurDataURL": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAABwBQCdASoUABQAPu1urlKppiQiqAgBMB2JbACw7dwAel81wVVsA+r8m2NM743uoJVGcucAAPy0q6bK6V7R4KiVZ7MuKY7EdYAQUVV7yDsAu5lcktD87CymIjjVuTaZgWZt8GF1y+Yjr6WL1N8gDwqyp5B6l6f5dngy7S/z2mlFLB44NFsnlMw/cZKYzr9RlAo9RN1wkgYvcFrLyNHDtROlc59ZnkLMTbxg4MOQ/bszpCiWlDSIlweElqv+HUa9xX8Ic7QAAAA=",
+        "dominantColour": "#e8f5f8"
+      }
+    ],
+    "description": "The 5 L PPM Bottle is part of PPM Zambia’s 1 L–10 L PET Bottles range and is presented in 5 L. Contact PPM Zambia to confirm specifications, colours, closure compatibility and current production availability.",
+    "searchableText": "5 l ppm bottle 1 l–10 l pet bottles 5 l 5l ppm.jpg beverages general packaging",
+    "isCollection": false,
+    "isFeatured": false,
+    "sortOrder": 58
+  },
+  {
     "id": "pet-bottles-1-10l-spiral",
     "slug": "spiral-bottle-pet-bottles-1-10l",
     "name": "Spiral Bottle",
@@ -3139,7 +3176,7 @@
     "searchableText": "spiral bottle 1 l–10 l pet bottles 5 l 5l spiral (1).jpg 5l spiral (2).jpg 5l spiral (3).jpg 5l spiral (4).jpg beverages general packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 58
+    "sortOrder": 59
   },
   {
     "id": "pet-bottles-1-10l-round-all-sizes-general",
@@ -3199,7 +3236,7 @@
     "searchableText": "round collection 1 l–10 l pet bottles round - all sizes (general) (1).jpg round - all sizes (general) (2).jpg round - all sizes (general) (3).jpg beverages general packaging",
     "isCollection": true,
     "isFeatured": false,
-    "sortOrder": 59
+    "sortOrder": 60
   },
   {
     "id": "beverage-bottles-beverage-bottles-1",
@@ -3235,7 +3272,7 @@
     "searchableText": "beverage bottle collection beverage bottles beverage bottles 1.jpg beverages general packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 60
+    "sortOrder": 61
   },
   {
     "id": "beverage-bottles-beverage-bottles-2",
@@ -3271,7 +3308,7 @@
     "searchableText": "beverage bottle collection beverage bottles beverage bottles 2.jpg beverages general packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 61
+    "sortOrder": 62
   },
   {
     "id": "beverage-bottles-beverage-bottles-3",
@@ -3307,7 +3344,7 @@
     "searchableText": "beverage bottle collection beverage bottles beverage bottles 3.jpg beverages general packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 62
+    "sortOrder": 63
   },
   {
     "id": "dispenser-bottles-king",
@@ -3368,7 +3405,7 @@
     "searchableText": "king bottle dispenser bottles 18.9 l 18.9l king (1).jpg 18.9l king (2).jpg 18.9l king (3).jpg water dispensers",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 63
+    "sortOrder": 64
   },
   {
     "id": "dispenser-bottles-ring",
@@ -3417,7 +3454,7 @@
     "searchableText": "ring bottle dispenser bottles 18.9 l 18.9l ring (1).jpg 18.9l ring (2).jpg water dispensers",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 64
+    "sortOrder": 65
   },
   {
     "id": "dispenser-bottles-special",
@@ -3466,7 +3503,7 @@
     "searchableText": "special bottle dispenser bottles 18.9 l 18.9l special (1).jpg 18.9l special (2).jpg water dispensers",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 65
+    "sortOrder": 66
   },
   {
     "id": "plastic-jars-circular-jars",
@@ -3563,7 +3600,7 @@
     "searchableText": "circular jars bottle plastic jars circular jars (1).jpg circular jars (2).jpg circular jars (3).jpg circular jars (4).jpg circular jars (5).jpg circular jars (6).jpg food and condiments dry products general packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 66
+    "sortOrder": 67
   },
   {
     "id": "plastic-jars-square-jars-general",
@@ -3696,7 +3733,7 @@
     "searchableText": "square jars - collection plastic jars square jars - general (1).jpg square jars - general (2).jpg square jars - general (3).jpg square jars - general (4).jpg square jars - general (5).jpg square jars - general (6).jpg square jars - general (7).jpg square jars - general (8).jpg square jars - general (9).jpg food and condiments dry products general packaging",
     "isCollection": true,
     "isFeatured": false,
-    "sortOrder": 67
+    "sortOrder": 68
   },
   {
     "id": "condiments-captain",
@@ -3733,7 +3770,7 @@
     "searchableText": "captain bottle condiments packaging 100 ml 100mls captain.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 68
+    "sortOrder": 69
   },
   {
     "id": "condiments-spice",
@@ -3819,7 +3856,7 @@
     "searchableText": "spice bottle condiments packaging 100 ml 200 ml 100mls, 200mls spice (1).jpg 100mls, 200mls spice (2).jpg 100mls, 200mls spice (3).jpg 100mls, 200mls spice (4).jpg 100mls, 200mls spice (5).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 69
+    "sortOrder": 70
   },
   {
     "id": "condiments-royal",
@@ -3856,7 +3893,7 @@
     "searchableText": "royal bottle condiments packaging 150 ml 150mls royal.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 70
+    "sortOrder": 71
   },
   {
     "id": "condiments-legend",
@@ -3893,7 +3930,7 @@
     "searchableText": "legend bottle condiments packaging 1 l 1l legend (2).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 71
+    "sortOrder": 72
   },
   {
     "id": "condiments-gin-tomato-sauce",
@@ -3930,7 +3967,7 @@
     "searchableText": "gin - tomato sauce bottle condiments packaging 200 ml 200mls gin - tomato sauce.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 72
+    "sortOrder": 73
   },
   {
     "id": "condiments-glory",
@@ -4015,7 +4052,7 @@
     "searchableText": "glory bottle condiments packaging 250 ml 250mls glory (1).jpg 250mls glory (2).jpg 250mls glory (3).jpg 250mls glory (4).jpg 250mls glory (5).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 73
+    "sortOrder": 74
   },
   {
     "id": "condiments-honey-hexagon",
@@ -4053,7 +4090,7 @@
     "searchableText": "honey hexagon bottle condiments packaging 250 ml 350 ml 250mls, 350mls honey hexagon.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 74
+    "sortOrder": 75
   },
   {
     "id": "condiments-honey-squeeze",
@@ -4091,7 +4128,7 @@
     "searchableText": "honey squeeze bottle condiments packaging 250 ml 350 ml 250mls, 350mls honey squeeze.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 75
+    "sortOrder": 76
   },
   {
     "id": "condiments-detergent-straight-sauce",
@@ -4142,7 +4179,7 @@
     "searchableText": "detergent straight - sauce bottle condiments packaging 250 ml 500 ml 750 ml 250mls, 500mls, 750mls detergent straight - sauce (1).jpg 250mls, 500mls, 750mls detergent straight - sauce (2).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 76
+    "sortOrder": 77
   },
   {
     "id": "condiments-tom-tom-sauce",
@@ -4179,7 +4216,7 @@
     "searchableText": "tom tom - sauce bottle condiments packaging 350 ml 350mls tom tom - sauce.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 77
+    "sortOrder": 78
   },
   {
     "id": "condiments-hunter",
@@ -4253,7 +4290,7 @@
     "searchableText": "hunter bottle condiments packaging 350 ml 500 ml 350mls, 500mls hunter (1).jpeg 350mls, 500mls hunter (2).jpeg 350mls, 500mls hunter (3).jpg 350mls, 500mls hunter (4).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 78
+    "sortOrder": 79
   },
   {
     "id": "condiments-punch-sauce",
@@ -4303,7 +4340,7 @@
     "searchableText": "punch - sauce bottle condiments packaging 350 ml 500 ml 350mls, 500mls punch - sauce (1).jpg 350mls, 500mls punch - sauce (2).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 79
+    "sortOrder": 80
   },
   {
     "id": "condiments-tomato-sauce",
@@ -4376,7 +4413,7 @@
     "searchableText": "tomato sauce bottle condiments packaging 375 ml 375mls tomato sauce (1).jpg 375mls tomato sauce (2).jpg 375mls tomato sauce (3).jpg 375mls tomato sauce (4).jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 80
+    "sortOrder": 81
   },
   {
     "id": "condiments-all-tomato-sauce-bottles",
@@ -4411,7 +4448,7 @@
     "searchableText": "all tomato sauce bottles bottle condiments packaging all tomato sauce bottles.jpg food and condiments",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 81
+    "sortOrder": 82
   },
   {
     "id": "home-care-captain",
@@ -4463,7 +4500,7 @@
     "searchableText": "captain bottle home care, cosmetic, pharmaceutical & chemical packaging 100 ml 100mls captain (1).jpg 100mls captain (2).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 82
+    "sortOrder": 83
   },
   {
     "id": "home-care-pine-gel-bucket",
@@ -4503,7 +4540,7 @@
     "searchableText": "pine gel bucket home care, cosmetic, pharmaceutical & chemical packaging 1 l 1l pine gel bucket.jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 83
+    "sortOrder": 84
   },
   {
     "id": "home-care-chlorine",
@@ -4555,7 +4592,7 @@
     "searchableText": "chlorine bottle home care, cosmetic, pharmaceutical & chemical packaging 250 ml 250mls chlorine (1).jpg 250mls chlorine (2).png home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 84
+    "sortOrder": 85
   },
   {
     "id": "home-care-spirit",
@@ -4595,7 +4632,7 @@
     "searchableText": "spirit bottle home care, cosmetic, pharmaceutical & chemical packaging 250 ml 250mls spirit (1).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 85
+    "sortOrder": 86
   },
   {
     "id": "home-care-bubble-detergent",
@@ -4648,7 +4685,7 @@
     "searchableText": "bubble detergent bottle home care, cosmetic, pharmaceutical & chemical packaging 250 ml 350 ml 250mls, 350mls bubble detergent (1).jpg 250mls, 350mls bubble detergent (2).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 86
+    "sortOrder": 87
   },
   {
     "id": "home-care-love",
@@ -4750,7 +4787,7 @@
     "searchableText": "love bottle home care, cosmetic, pharmaceutical & chemical packaging 250 ml 400 ml 750 ml 250mls, 400mls, 750mls love (1).jpg 250mls, 400mls, 750mls love (2).jpg 250mls, 400mls, 750mls love (3).jpg 250mls, 400mls, 750mls love (4).jpg 250mls, 400mls, 750mls love (5).jpg 250mls, 400mls, 750mls love (6).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 87
+    "sortOrder": 88
   },
   {
     "id": "home-care-chem",
@@ -4792,7 +4829,7 @@
     "searchableText": "chem bottle home care, cosmetic, pharmaceutical & chemical packaging 250 ml 500 ml 1 l 250mls, 500mls, 1l chem.jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 88
+    "sortOrder": 89
   },
   {
     "id": "home-care-detergent-straight",
@@ -4894,7 +4931,7 @@
     "searchableText": "detergent straight bottle home care, cosmetic, pharmaceutical & chemical packaging 250 ml 500 ml 750 ml 250mls, 500mls, 750mls detergent straight (1).jpg 250mls, 500mls, 750mls detergent straight (2).jpg 250mls, 500mls, 750mls detergent straight (3).png 250mls, 500mls, 750mls detergent straight (4).jpg 250mls, 500mls, 750mls detergent straight (5).jpeg 250mls, 500mls, 750mls detergent straight (6).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 89
+    "sortOrder": 90
   },
   {
     "id": "home-care-fabric-conditioner",
@@ -5030,7 +5067,7 @@
     "searchableText": "fabric conditioner bottle home care, cosmetic, pharmaceutical & chemical packaging 2 l 2l fabric conditioner (1).jpg 2l fabric conditioner (2).jpg 2l fabric conditioner (3).jpg 2l fabric conditioner (4).jpg 2l fabric conditioner (5).jpg 2l fabric conditioner (6).jpg 2l fabric conditioner (7).jpg 2l fabric conditioner (8).jpg 2l fabric conditioner (9).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 90
+    "sortOrder": 91
   },
   {
     "id": "home-care-detergent-curve",
@@ -5095,7 +5132,7 @@
     "searchableText": "detergent curve bottle home care, cosmetic, pharmaceutical & chemical packaging 400 ml 750 ml 400mls, 750mls detergent curve (1).jpg 400mls, 750mls detergent curve (2).jpg 400mls, 750mls detergent curve (3).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 91
+    "sortOrder": 92
   },
   {
     "id": "home-care-dress-hdpe-detergent",
@@ -5147,7 +5184,7 @@
     "searchableText": "dress hdpe detergent bottle home care, cosmetic, pharmaceutical & chemical packaging 500 ml 500mls dress hdpe detergent (1).jpg 500mls dress hdpe detergent (2).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
-    "sortOrder": 92
+    "sortOrder": 93
   },
   {
     "id": "home-care-dress-pet-detergent",
@@ -5209,46 +5246,6 @@
     ],
     "description": "The Dress PET Detergent Bottle is part of PPM Zambia’s Home Care, Cosmetic, Pharmaceutical & Chemical Packaging range and is presented in 500 ml. Contact PPM Zambia to confirm specifications, colours, closure compatibility and current production availability.",
     "searchableText": "dress pet detergent bottle home care, cosmetic, pharmaceutical & chemical packaging 500 ml 500mls dress pet detergent (1).jpg 500mls dress pet detergent (2).jpg 500mls dress pet detergent (3).jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
-    "isCollection": false,
-    "isFeatured": false,
-    "sortOrder": 93
-  },
-  {
-    "id": "home-care-dress-pet-juice",
-    "slug": "dress-pet-juice-bottle-home-care",
-    "name": "Dress PET Juice Bottle",
-    "shortName": "Dress PET Juice",
-    "categoryId": "home-care",
-    "categoryName": "Home Care, Cosmetic, Pharmaceutical & Chemical Packaging",
-    "sourceFolder": "Group 7 = Home Care Packaging (Detergents, Cosmetic, Pharmaceuticals & Chemicals)",
-    "sourceFiles": [
-      "500mls Dress PET Juice.jpg"
-    ],
-    "capacities": [
-      "500 ml"
-    ],
-    "applications": [
-      "Home Care and Detergents",
-      "Cosmetics and Personal Care",
-      "Pharmaceutical Packaging",
-      "Chemical Packaging"
-    ],
-    "material": "PET",
-    "images": [
-      {
-        "sourceFile": "500mls Dress PET Juice.jpg",
-        "webp480": "/products/home-care/232-500mls-dress-pet-juice-480.webp",
-        "webp800": "/products/home-care/232-500mls-dress-pet-juice-800.webp",
-        "webpOriginal": "/products/home-care/232-500mls-dress-pet-juice-1080.webp",
-        "alt": "Dress PET Juice Bottle in 500 ml — Home Care, Cosmetic, Pharmaceutical & Chemical Packaging",
-        "width": 1080,
-        "height": 1080,
-        "blurDataURL": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBQCdASoUABQAPu1urlIppiQiqAgBMB2JbACdMxgBs4f6BV822gZoeOp9c9MdGfAAAP6wEF7+69bXK8jCO2ACyrgGZiE/67LmiHatqPQgJhIv/hQmYR32DsIRmhvZ3pTY56wim8MNbsidSj3vAI9h26OLeqGgioCs4vNS1D8MTgjJwhLyUu4a5jmVauXO3gDZcOraizu7KNOKzo+O93kojgYD4k+KyCpFpI2YwLeNgxjL2Abaa3eAAAA=",
-        "dominantColour": "#e8f5f8"
-      }
-    ],
-    "description": "The Dress PET Juice Bottle is part of PPM Zambia’s Home Care, Cosmetic, Pharmaceutical & Chemical Packaging range and is presented in 500 ml. Contact PPM Zambia to confirm specifications, colours, closure compatibility and current production availability.",
-    "searchableText": "dress pet juice bottle home care, cosmetic, pharmaceutical & chemical packaging 500 ml 500mls dress pet juice.jpg home care and detergents cosmetics and personal care pharmaceutical packaging chemical packaging",
     "isCollection": false,
     "isFeatured": false,
     "sortOrder": 94

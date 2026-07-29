@@ -1,0 +1,20 @@
+[Unit]
+Description=PPM Zambia Website CMS
+After=network.target
+
+[Service]
+Type=simple
+User=director
+Group=director
+WorkingDirectory=/var/www/ppmzambia
+EnvironmentFile=/var/www/ppmzambia/.env.cms
+ExecStart=/usr/bin/node /var/www/ppmzambia/cms/server.mjs
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/var/www/ppmzambia
+
+[Install]
+WantedBy=multi-user.target
